@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story – Heart Disease Analysis</title>
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f4f8; color: #1a202c; }
+        header {
+            background: linear-gradient(135deg, #c0392b, #922b21);
+            color: white; padding: 20px 40px;
+            display: flex; align-items: center; gap: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        header .icon { font-size: 2.5rem; }
+        header h1 { font-size: 1.8rem; font-weight: 700; }
+        header p { font-size: 0.95rem; opacity: 0.85; }
+        nav { background: #922b21; display: flex; gap: 2px; padding: 0 40px; }
+        nav a { color: white; text-decoration: none; padding: 12px 20px; font-size: 0.9rem; opacity: 0.8; transition: all 0.2s; }
+        nav a:hover, nav a.active { opacity: 1; background: rgba(255,255,255,0.15); }
+        .page-title { padding: 30px 40px 16px; font-size: 1.4rem; font-weight: 700; color: #2d3748; }
+        .page-title span { color: #c0392b; }
+        .instructions {
+            margin: 0 40px 20px;
+            background: #fff5f5; border: 1px solid #feb2b2;
+            border-radius: 8px; padding: 16px 20px;
+            font-size: 0.9rem; color: #742a2a;
+        }
+        .instructions strong { display: block; margin-bottom: 4px; }
+        .tableau-container {
+            margin: 0 40px 40px;
+            background: white; border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            overflow: hidden; min-height: 600px;
+            display: flex; align-items: center; justify-content: center;
+            flex-direction: column; gap: 16px;
+        }
+        tableau-viz { width: 100%; height: 800px; }
+        .placeholder { text-align: center; padding: 60px; color: #718096; }
+        .placeholder .big-icon { font-size: 4rem; margin-bottom: 16px; }
+        .placeholder h3 { font-size: 1.2rem; color: #4a5568; margin-bottom: 8px; }
+        .placeholder p { font-size: 0.9rem; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="icon">❤️</div>
+        <div>
+            <h1>Heart Disease Analysis</h1>
+            <p>Data-driven insights powered by Tableau & Flask</p>
+        </div>
+    </header>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/story" class="active">Story</a>
+    </nav>
+
+    <div class="page-title">📖 Data <span>Story</span></div>
+
+    <div class="tableau-container">
+        <tableau-viz
+            src="https://public.tableau.com/views/HeartDiseaseStory_17733161361020/Story1"
+            toolbar="bottom"
+            style="width:100%; height:900px;">
+        </tableau-viz>
+    </div>
+</body>
+</html>
